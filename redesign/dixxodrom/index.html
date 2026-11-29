@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1c1d1c" />
+    <meta
+      name="description"
+      content="Подберите карт для взрослого или ребёнка, узнайте цену разового заезда и позвоните в прокат DiXXodrom."
+    />
+    <title>Картинг в Измайлово · DiXXodrom</title>
+    <link rel="icon" type="image/png" href="assets/dixxodrom.png" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script defer src="assets/typography.js"></script>
+    <script defer src="assets/site.js"></script>
+    <script defer src="assets/cursor.js"></script>
+    <link rel="stylesheet" href="assets/race.css" />
+    <script defer src="assets/race.js"></script>
+  </head>
+  <body data-page="index">
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="head">
+      <div class="wrap head-in">
+        <a class="brand" href="index.html" aria-label="DiXXodrom, на главную"
+          ><img src="assets/dixxodrom.png" alt="DiXXodrom — картинг-клуб" width="300" height="96"
+        /></a>
+        <nav class="desktop-nav" aria-label="Основные разделы">
+          <a href="rides.html">Заезды и цены</a><a href="school.html">Школа</a
+          ><a href="racing.html">Соревнования</a><a href="events.html">Аренда трассы</a>
+        </nav>
+        <a class="magnet" href="contacts.html#rental"
+          ><span
+            >Контакты
+            <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" /></svg></span
+        ></a>
+        <a
+          class="head-phone"
+          href="tel:+74997859546"
+          aria-label="Позвонить в прокат DiXXodrom, +7 (499) 785-95-46"
+          ><svg aria-hidden="true" viewBox="0 0 24 24">
+            <path
+              d="m6 3 3.5 1-.1 4-2 1.3c1.2 3 4 5.8 7.2 7l1.8-2.2 3.8.7.8 3.6c.2 1.2-.8 2.6-2.2 2.6C10.4 21 3 13.7 3 5.6 3 4.1 4.3 2.6 6 3Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linejoin="round"
+            /></svg
+          ><span>+7 <span class="type-tail">(499) 785-95-46</span></span></a
+        >
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" /></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню" hidden>
+        <a href="rides.html">Заезды и цены</a><a href="school.html">Школа</a
+        ><a href="racing.html">Соревнования</a><a href="events.html">Аренда трассы</a
+        ><a href="rules.html">Правила посещения</a><a href="contacts.html#entrance">Как добраться</a
+        ><a href="index.html#picker">Подобрать заезд</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="hero-body">
+          <div class="hero-copy">
+            <div class="hero-heading">
+              <p class="hero-location">Москва · стадион «Ракета»</p>
+              <h1>Картинг <br /><em>в Измайлово</em></h1>
+            </div>
+            <div class="hero-intro">
+              <p>
+                Открытая трасса для взрослых и детей. Подберите карт по росту и узнайте
+                <span class="type-tail">цену заезда.</span>
+              </p>
+              <span class="hero-kart" aria-hidden="true"
+                ><svg viewBox="0 0 68 46"><use href="assets/racing-marks.svg#kart" /></svg
+              ></span>
+            </div>
+            <div class="actions">
+              <a class="btn primary" href="#picker"
+                >Подобрать заезд<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" /></svg></a
+              ><a class="text-link pale" href="rides.html#prices"
+                >Все цены<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" /></svg
+              ></a>
+            </div>
+          </div>
+          <figure class="hero-art motion-scene">
+            <img
+              class=""
+              src="assets/on-track.webp"
+              alt="Два пилота DiXXodrom проходят поворот у сине-жёлтых отбойников"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+        <div class="stat-band">
+          <div class="wrap stats">
+            <div>
+              <b>570 <small>м</small></b
+              ><span>длина трассы</span>
+            </div>
+            <div>
+              <b>10 <small>мин</small></b
+              ><span>один заезд</span>
+            </div>
+            <div>
+              <b>5,5 <i>/</i> 9 <small>л. с.</small></b
+              ><span>мощность картов</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="picker-section wrap section" id="picker">
+        <div class="section-head">
+          <h2>Подобрать заезд</h2>
+          <div class="eyebrow">
+            <svg class="flag" aria-hidden="true" viewBox="0 0 28 18">
+              <path
+                fill="currentColor"
+                d="M0 0h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4zM6 6h6v6H6zm12 0h6v6h-6zM0 12h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4z"
+              /></svg
+            >Разовый прокат
+          </div>
+        </div>
+        <div class="picker-layout">
+          <form class="pickform" id="ride-form" action="rides.html#prices">
+            <fieldset>
+              <legend>Кто едет?</legend>
+              <div class="segments">
+                <label><input type="radio" name="who" value="child" checked /><span>Ребёнок</span></label
+                ><label><input type="radio" name="who" value="adult" /><span>Взрослый</span></label
+                ><label><input type="radio" name="who" value="student" /><span>Студент</span></label
+                ><label><input type="radio" name="who" value="pair" /><span>Вдвоём</span></label>
+              </div>
+            </fieldset>
+            <p class="child-help" id="child-help">Ребёнок может попробовать самостоятельный заезд с 5 лет.</p>
+            <div class="field" id="height-field">
+              <label for="height">Рост пилота</label>
+              <div class="unit-input">
+                <input
+                  type="number"
+                  id="height"
+                  name="height"
+                  inputmode="decimal"
+                  min="1"
+                  max="300"
+                  step="any"
+                  placeholder="Например, 130"
+                  required
+                /><span>см</span>
+              </div>
+            </div>
+            <div class="pair-fields" id="pair-fields" hidden>
+              <p>
+                Взрослый ведёт карт, ребёнок младше 7 лет едет пассажиром. Клуб указывает для этого тарифа
+                <span class="type-tail">возраст пассажира.</span>
+              </p>
+              <label for="age">Возраст ребёнка, полных лет</label
+              ><input
+                id="age"
+                name="age"
+                type="number"
+                inputmode="numeric"
+                min="0"
+                max="17"
+                step="1"
+                placeholder="Например, 5"
+                disabled
+              />
+            </div>
+            <fieldset>
+              <legend>День посещения</legend>
+              <div class="segments">
+                <label
+                  ><input type="radio" name="day" value="weekday" checked /><span>Будний день</span></label
+                ><label><input type="radio" name="day" value="weekend" /><span>Выходной</span></label>
+              </div>
+            </fieldset>
+            <details id="promo" class="promo" open>
+              <summary><span>Счастливый час</span><span class="promo-price">1 000 ₽</span></summary>
+              <p>
+                По будням с 11:00 до 14:00 заезд стоит 1 000 ₽ для детей на карте 5,5 л. с. в нечётные числа
+                и для студентов на карте 9 л. с. в чётные. По понедельникам прокат открывается в 12:00.
+                Для двухместного карта действует <span class="type-tail">обычный тариф.</span>
+              </p>
+              <label class="check-promo"
+                ><input type="checkbox" id="offer" name="offer" /> Проверить мой заезд по акции</label
+              >
+              <div id="promo-fields" class="promo-fields" hidden>
+                <div>
+                  <label for="visit-date">Дата</label
+                  ><input type="date" name="date" id="visit-date" disabled />
+                </div>
+                <div>
+                  <label for="visit-time">Начало заезда</label
+                  ><input type="time" name="time" id="visit-time" disabled />
+                </div>
+              </div>
+            </details>
+            <p class="form-note">
+              Подбор рассчитывает цену. Для записи и выбора свободного времени позвоните в прокат.
+            </p>
+            <button type="submit" class="btn dark" id="calculate">
+              Рассчитать заезд
+              <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" />
+              </svg></button
+            ><noscript><p>Посмотрите цены для всех картов и позвоните в прокат.</p></noscript>
+          </form>
+          <div class="ticket-slot">
+            <div class="ticket" aria-live="polite" aria-atomic="true">
+              <div class="ticket-head">
+                <span
+                  ><svg class="flag" aria-hidden="true" viewBox="0 0 28 18">
+                    <path
+                      fill="currentColor"
+                      d="M0 0h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4zM6 6h6v6H6zm12 0h6v6h-6zM0 12h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4z"
+                    />
+                  </svg>
+                  Ваш заезд</span
+                ><span>10 мин</span>
+              </div>
+              <div class="ticket-body" id="ride-result" tabindex="-1">
+                <div class="ticket-placeholder">
+                  <svg class="wheel-icon" aria-hidden="true" viewBox="0 0 64 64" fill="none">
+                    <circle cx="32" cy="32" r="26" />
+                    <circle cx="32" cy="32" r="6" />
+                    <path d="M7 26q25-9 50 0M12 44l14-11m26 11L38 33m-6 6v18" />
+                  </svg>
+                  <h3>Какой карт <span class="type-tail">вам подойдёт?</span></h3>
+                  <p>
+                    Выберите пилота, укажите рост или возраст пассажира
+                    <span class="type-tail">и день посещения.</span>
+                  </p>
+                </div>
+              </div>
+              <div class="ticket-foot" aria-hidden="true"><span class="barcode"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="track-section" id="track">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Трасса DiXXodrom</h2>
+            <div class="eyebrow">
+              <svg class="flag" aria-hidden="true" viewBox="0 0 28 18">
+                <path
+                  fill="currentColor"
+                  d="M0 0h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4zM6 6h6v6H6zm12 0h6v6h-6zM0 12h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4z"
+                /></svg
+              >Стадион «Ракета»
+            </div>
+          </div>
+        </div>
+        <div class="race-layout">
+          <div class="circuit-game" id="race" data-phase="ambient">
+            <div
+              class="race-stage"
+              id="race-stage"
+              tabindex="-1"
+              aria-label="Гоночная трасса"
+              aria-describedby="race-instructions"
+            >
+              <svg
+                class="circuit-svg"
+                viewBox="205 255 2560 1650"
+                preserveAspectRatio="xMidYMid meet"
+                role="img"
+                aria-labelledby="circuit-label circuit-desc"
+              >
+                <title id="circuit-label">Трасса DiXXodrom, вид сверху</title>
+                <desc id="circuit-desc">
+                  Конфигурация по схеме клуба. Старт у нижней трибуны, финиш на внутренней прямой перед
+                  въездом в пит-лейн.
+                </desc>
+                <defs>
+                  <pattern id="survey-grid" width="91" height="91" patternUnits="userSpaceOnUse">
+                    <path d="M91 0H0v91" fill="none" stroke="#ffddd0" stroke-opacity=".21" stroke-width="2" />
+                    <circle cx="1" cy="1" r="3" fill="#ffcfb9" opacity=".55" />
+                  </pattern>
+                  <pattern
+                    id="stand-deck"
+                    width="13"
+                    height="13"
+                    patternUnits="userSpaceOnUse"
+                    patternTransform="rotate(-38)"
+                  >
+                    <rect width="13" height="13" fill="#ead9b8" />
+                    <path d="M0 0v13" stroke="#a98a70" stroke-width="4" />
+                  </pattern>
+                  <pattern id="finish-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                    <rect width="20" height="20" fill="#fff6e6" />
+                    <path d="M0 0h10v10H0zm10 10h10v10H10z" fill="#212425" />
+                  </pattern>
+                  <path
+                    id="course-line"
+                    d="M1010 1704 C867 1725 700 1740 580 1732 C452 1727 428 1634 444 1485 L468 1190
+C474 1104 480 1082 567 1071 C664 1068 720 1090 728 1194 L752 1350
+C760 1492 778 1531 860 1534 C983 1538 1036 1469 1022 1326 L1009 1200
+C998 1028 946 944 860 882 C771 819 610 821 500 788 C379 754 350 682 379 576
+C402 457 554 469 700 482 C966 506 1155 641 1286 771 C1409 904 1470 958 1644 995
+C1848 1036 2035 967 2028 860 C2021 758 1906 712 1770 658 C1629 603 1564 580 1579 498
+C1606 386 1807 416 1982 403 C2210 386 2404 428 2456 552 C2522 720 2489 895 2389 1009
+C2237 1200 2012 1223 1768 1222 L1446 1245 C1332 1251 1278 1263 1293 1364
+C1300 1462 1377 1472 1475 1472 L1995 1450 C2160 1445 2233 1363 2321 1366
+C2436 1366 2480 1450 2482 1550 C2489 1650 2436 1712 2357 1703 C2249 1689 2196 1647 2095 1640
+C1780 1615 1422 1656 1010 1704Z"
+                  />
+                </defs>
+                <rect x="0" y="0" width="3200" height="2200" fill="#b63226" />
+                <rect x="0" y="0" width="3200" height="2200" fill="url(#survey-grid)" />
+                <g fill="none" stroke="#f8b9a1" stroke-width="4" opacity=".6">
+                  <path d="M250 456v-62h62m2350-16h62v62M239 1715v64h70m2345-28h66v-68" />
+                </g>
+                <g fill="url(#stand-deck)" stroke="#5b4135" stroke-width="7">
+                  <rect x="835" y="1802" width="495" height="43" rx="5" transform="rotate(-4 835 1802)" />
+                  <rect x="2660" y="1115" width="44" height="315" rx="6" />
+                </g>
+                <path
+                  d="M2178 1377q236-130 328-24 110 132 42 326-37 98-198 77"
+                  fill="none"
+                  stroke="#eed9b8"
+                  stroke-width="43"
+                />
+                <path
+                  d="M2178 1377q236-130 328-24 110 132 42 326-37 98-198 77"
+                  fill="none"
+                  stroke="#55514a"
+                  stroke-width="32"
+                />
+                <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+                  <use href="#course-line" stroke="#782b23" stroke-width="126" transform="translate(0 13)" />
+                  <use href="#course-line" stroke="#f6e7c9" stroke-width="118" />
+                  <use
+                    href="#course-line"
+                    stroke="#df4634"
+                    stroke-width="114"
+                    stroke-dasharray="49 45"
+                    stroke-linecap="butt"
+                  />
+                  <use href="#course-line" stroke="#22282a" stroke-width="96" />
+                  <use href="#course-line" stroke="#363b3b" stroke-width="86" />
+                  <use href="#course-line" stroke="#464946" stroke-opacity=".55" stroke-width="55" />
+                  <use
+                    href="#course-line"
+                    stroke="#cccbc1"
+                    stroke-opacity=".42"
+                    stroke-width="2"
+                    stroke-dasharray="22 29"
+                  />
+                </g>
+                <g fill="none" stroke="#e5dece" stroke-width="3" opacity=".88">
+                  <path transform="translate(1100 1712) rotate(-6)" d="M18-13H-18v26h36" />
+                  <path transform="translate(1237 1664) rotate(-6)" d="M18-13H-18v26h36" />
+                  <path transform="translate(1374 1688) rotate(-6)" d="M18-13H-18v26h36" />
+                  <path transform="translate(1511 1640) rotate(-6)" d="M18-13H-18v26h36" />
+                  <path transform="translate(1648 1664) rotate(-6)" d="M18-13H-18v26h36" />
+                  <path transform="translate(1785 1616) rotate(-6)" d="M18-13H-18v26h36" />
+                </g>
+                <g transform="translate(1010 1704) rotate(-6)">
+                  <rect x="-5" y="-47" width="10" height="94" fill="#fff3df" />
+                </g>
+                <g transform="translate(1888 1455) rotate(-2)">
+                  <rect x="-11" y="-46" width="22" height="92" fill="url(#finish-grid)" />
+                </g>
+                <g
+                  class="circuit-labels"
+                  fill="#fff1d9"
+                  font-size="40"
+                  font-family="Roboto Condensed,Arial,sans-serif"
+                  font-weight="750"
+                  letter-spacing="2"
+                >
+                  <text x="1022" y="1598">СТАРТ</text>
+                  <text x="1752" y="1372">ФИНИШ</text>
+                </g>
+                <g id="race-fleet">
+                  <g
+                    class="race-kart"
+                    data-car="0"
+                    transform="translate(1010 1690) rotate(173)"
+                    style="--paint: #ff4334"
+                  >
+                    <path class="pilot-marker" d="m-11-40 11 9 11-9-11-7z" />
+                    <use href="assets/racing-marks.svg#kart" x="-42" y="-29" width="84" height="58" />
+                  </g>
+                  <g
+                    class="race-kart"
+                    data-car="1"
+                    transform="translate(1735 638) rotate(-154)"
+                    style="--paint: #ffc345"
+                  >
+                    <use href="assets/racing-marks.svg#kart" x="-42" y="-29" width="84" height="58" />
+                  </g>
+                  <g
+                    class="race-kart"
+                    data-car="2"
+                    transform="translate(515 788) rotate(16)"
+                    style="--paint: #8ed4dd"
+                  >
+                    <use href="assets/racing-marks.svg#kart" x="-42" y="-29" width="84" height="58" />
+                  </g>
+                  <g
+                    class="race-kart"
+                    data-car="3"
+                    transform="translate(2475 760) rotate(100)"
+                    style="--paint: #b6aeff"
+                  >
+                    <use href="assets/racing-marks.svg#kart" x="-42" y="-29" width="84" height="58" />
+                  </g>
+                  <g
+                    class="race-kart"
+                    data-car="4"
+                    transform="translate(1310 1415) rotate(60)"
+                    style="--paint: #a7d283"
+                  >
+                    <use href="assets/racing-marks.svg#kart" x="-42" y="-29" width="84" height="58" />
+                  </g>
+                </g>
+              </svg>
+              <div class="race-brief" id="race-brief" hidden aria-hidden="true">
+                <div class="start-panel">
+                  <strong id="race-count">На старт</strong>
+                  <p id="race-guide">
+                    <span class="key-hint"
+                      ><kbd>Пробел</kbd> — газ<br /><kbd
+                        ><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m9 4-6 6 6 6M3 10h14" /></svg
+                      ></kbd>
+                      <kbd
+                        ><svg aria-hidden="true" viewBox="0 0 20 20">
+                          <path d="m11 4 6 6-6 6M17 10H3" /></svg></kbd
+                      > — руль</span
+                    ><span class="touch-hint">Удерживайте газ.<br />Ведите руль влево или вправо.</span>
+                  </p>
+                </div>
+              </div>
+              <button
+                id="race-motion"
+                type="button"
+                hidden
+                aria-pressed="false"
+                aria-label="Приостановить показ гонки"
+              >
+                <svg class="pause-icon" aria-hidden="true" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M4 3h4v14H4zm8 0h4v14h-4z" /></svg
+                ><svg class="play-icon" aria-hidden="true" viewBox="0 0 20 20">
+                  <path fill="currentColor" d="M5 2l12 8-12 8z" />
+                </svg>
+              </button>
+            </div>
+            <div class="race-console">
+              <div class="race-controls-top">
+                <div>
+                  <p id="race-status" role="status" aria-live="polite">Заезд на трассе</p>
+                  <p id="race-instructions">
+                    <span class="key-hint"
+                      >Пробел — газ, стрелки — руль. Можно включить газ нажатием на педаль и управлять рулём
+                      мышью.</span
+                    ><span class="touch-hint">Удерживайте педаль газа и ведите руль в сторону поворота.</span>
+                  </p>
+                </div>
+                <button type="button" id="race-start" class="btn race-start" hidden>
+                  Начать гонку
+                  <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                    <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" />
+                  </svg>
+                </button>
+              </div>
+              <div class="race-live" hidden>
+                <output id="race-hud" aria-live="off"></output
+                ><button class="race-retire" type="button">Завершить заезд</button>
+              </div>
+              <div class="drive-controls" hidden>
+                <button
+                  type="button"
+                  id="steer-wheel"
+                  aria-label="Руль. Нажмите слева или справа либо потяните в сторону"
+                >
+                  <svg aria-hidden="true" viewBox="0 0 64 64">
+                    <use href="assets/racing-marks.svg#wheel" />
+                  </svg></button
+                ><span class="drive-hint">Ваш карт — красный</span
+                ><button type="button" id="race-pedal" aria-label="Газ" aria-pressed="false">
+                  <svg viewBox="0 0 32 40" aria-hidden="true">
+                    <path
+                      d="m10 3 15-1 2 28-4 7H9L6 31z"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    />
+                    <path
+                      d="m12 10 8-2m-8 8 9-3m-9 9 10-3m-9 9 9-3"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.5"
+                    /></svg
+                  ><span>Газ</span>
+                </button>
+              </div>
+              <div id="race-result" hidden>
+                <h3 tabindex="-1"></h3>
+                <p class="race-recap"></p>
+                <p>
+                  Хотите за руль настоящего карта? Позвоните в DiXXodrom и выберите
+                  <span class="type-tail">время заезда.</span>
+                </p>
+                <div class="actions">
+                  <a class="btn primary" href="contacts.html#rental"
+                    ><span class="link-copy"><span class="type-tail">На настоящую гонку</span></span
+                    ><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                      <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" /></svg></a
+                  ><button type="button" id="race-replay">Ещё заезд</button>
+                </div>
+              </div>
+              <noscript
+                ><p>Для игры <span class="type-tail">включите JavaScript.</span></p></noscript
+              >
+            </div>
+          </div>
+          <aside class="track-notes" aria-label="О трассе">
+            <dl class="track-numbers">
+              <div>
+                <dt>Длина</dt>
+                <dd>570 <small>м</small></dd>
+              </div>
+              <div>
+                <dt>Площадь</dt>
+                <dd>7 000 <small>м²</small></dd>
+              </div>
+            </dl>
+            <h3>Открытая трасса</h3>
+            <p>
+              Стартовая прямая идёт вдоль трибун. Финиш находится на внутренней прямой у пит-лейна. Место
+              посадки и павильоны — у входа на стадион.
+            </p>
+            <h3>Карты и хронометраж</h3>
+            <p>
+              В прокате — шасси «Пилот Карт» с двигателями Honda 5,5 и 9 л. с. Система Kartchrono фиксирует
+              время <span class="type-tail">каждого круга.</span>
+            </p>
+          </aside>
+        </div>
+      </section>
+      <section class="wrap section">
+        <div class="section-head">
+          <h2>В клубе</h2>
+          <div class="eyebrow">
+            <svg class="flag" aria-hidden="true" viewBox="0 0 28 18">
+              <path
+                fill="currentColor"
+                d="M0 0h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4zM6 6h6v6H6zm12 0h6v6h-6zM0 12h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4z"
+              /></svg
+            >DiXXodrom
+          </div>
+        </div>
+        <div class="cards">
+          <a href="school.html" class="feature"
+            ><div class="card-img motion-scene">
+              <img
+                class=""
+                src="assets/junior.webp"
+                alt="Юный пилот в шлеме"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-title">
+              <h3>Школа картинга</h3>
+              <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" />
+              </svg>
+            </div>
+            <p>Теория и практика для детей от 5 до 17 лет.</p></a
+          ><a href="racing.html" class="feature"
+            ><div class="card-img motion-scene">
+              <img
+                class=""
+                src="assets/grid.webp"
+                alt="Пилоты на трассе клуба"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-title">
+              <h3>Соревнования</h3>
+              <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" />
+              </svg>
+            </div>
+            <p>Календарь, результаты <span class="type-tail">и новости гонок.</span></p></a
+          ><a href="events.html" class="feature"
+            ><div class="card-img motion-scene">
+              <img
+                class=""
+                src="assets/pack.webp"
+                alt="Несколько картов на клубной трассе"
+                decoding="async"
+                loading="lazy"
+              />
+            </div>
+            <div class="feature-title">
+              <h3>Аренда трассы</h3>
+              <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" />
+              </svg>
+            </div>
+            <p>Трасса и павильон <span class="type-tail">для своей команды.</span></p></a
+          >
+        </div>
+      </section>
+      <section class="arrival" id="entrance">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Вход на стадион</h2>
+            <div class="eyebrow">
+              <svg class="flag" aria-hidden="true" viewBox="0 0 28 18">
+                <path
+                  fill="currentColor"
+                  d="M0 0h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4zM6 6h6v6H6zm12 0h6v6h-6zM0 12h6v6H0zm12 0h6v6h-6zm12 0h4v6h-4z"
+                /></svg
+              >Как добраться
+            </div>
+          </div>
+          <div class="gate-layout">
+            <div>
+              <h3>Стадион «Ракета»</h3>
+              <p class="gate-address">Москва, Измайловское шоссе, вл. 73, стр. 4</p>
+              <dl class="gate-info">
+                <div>
+                  <dt>Пешком</dt>
+                  <dd>
+                    От метро «Партизанская» идите вдоль Измайловского шоссе до указателя «Картинг». Войдите
+                    в ворота у парковки.
+                  </dd>
+                </div>
+                <div>
+                  <dt>На машине</dt>
+                  <dd>
+                    Двигайтесь по Измайловскому шоссе в сторону центра. У указателя «Картинг» поверните
+                    направо <span class="type-tail">к воротам стадиона.</span>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Прокат</dt>
+                  <dd>
+                    Понедельник 12:00–22:00<br />Вторник —
+                    <span class="type-tail">воскресенье 11:00–22:00</span>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+            <iframe
+              class="gate-map"
+              title="Ворота стадиона «Ракета» со стороны Измайловского шоссе"
+              src="https://yandex.ru/map-widget/v1/?ll=37.75942%2C55.78846&amp;z=18&amp;pt=37.75942%2C55.78846%2Cpm2rdm"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap foot-main">
+        <div>
+          <a href="index.html" class="brand"
+            ><img src="assets/dixxodrom.png" alt="DiXXodrom — картинг-клуб" width="300" height="96"
+          /></a>
+          <p>Стадион «Ракета»<br />Москва, Измайловское шоссе, 73, стр. 4</p>
+        </div>
+        <div>
+          <h2>Заезды</h2>
+          <a class="" href="index.html#picker">Подобрать заезд</a
+          ><a class="" href="rides.html#prices">Цены на прокат</a
+          ><a class="" href="rules.html">Правила посещения</a
+          ><a class="" href="contacts.html#entrance">Как добраться</a>
+        </div>
+        <div>
+          <h2>Клуб</h2>
+          <a class="" href="school.html">Школа картинга</a><a class="" href="racing.html">Соревнования</a
+          ><a class="" href="news.html">Новости гонок</a><a class="" href="events.html">Мероприятия</a
+          ><a class="" href="forum.html">Форум</a>
+        </div>
+        <div>
+          <h2>Прокат</h2>
+          <a class="foot-tel" href="tel:+74997859546"
+            ><span class="link-copy">+7 <span class="type-tail">(499) 785-95-46</span></span></a
+          ><a class="" href="contacts.html">Все контакты</a
+          ><a class="" href="https://t.me/dixxxodrom">Telegram клуба</a>
+        </div>
+      </div>
+      <div class="wrap credit"><span>DiXXodrom</span><span>Сайт создан Spoki Studio</span></div>
+    </footer>
+  </body>
+</html>
