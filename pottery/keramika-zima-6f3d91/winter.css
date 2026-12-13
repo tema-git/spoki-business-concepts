@@ -3,7 +3,14 @@ html[data-winter]{
   --pine:#133e36;--juniper:#215546;--holly:#ac3438;--berry:#8c242d;
   --porcelain:#fff8ea;--brass:#f3cf94;--ink:#3d3127;
 }
+/* Continue the snow behind the browser controls and during elastic scrolling.
+   The site's paper colour belongs to the content area only. */
+html[data-winter]{--snow-edge:#f2f7f8}
+html[data-winter],html[data-winter] body.t-body{background:var(--snow-edge)!important}
 html[data-winter] body{overflow-x:clip}
+html[data-winter] body.t-body>#allrecords{
+ background:#f5f1e8 linear-gradient(var(--snow-edge),var(--snow-edge)) bottom/100% 64px no-repeat
+}
 html[data-winter="night"] #allrecords#allrecords ::selection{color:#af2639!important;background:transparent!important;text-shadow:none!important}
 html[data-winter="night"] #allrecords#allrecords :is(#top,.in-hero,.in-footer,.contacts-section) ::selection{
   color:#ffac81!important;background:transparent!important
@@ -310,8 +317,20 @@ html[data-winter] #allrecords#allrecords :is([data-spoki-part="14-footer"],foote
 html[data-winter="night"] #allrecords#allrecords :is([data-spoki-part="14-footer"],footer.in-footer){
  --sky-fg:#f4fbff;--sky-head:#ffdda3;--sky-link:#ffe09e;--sky-line:#bcdfe959;
  --sky:radial-gradient(ellipse 75% 50% at 92% 104%,#348e98a8,transparent),
-       linear-gradient(170deg,#0c3234 0%,#092a37 48%,#103b4d 83%,#185667);
+       linear-gradient(180deg,var(--pine) 0%,#133e36 3%,#113b36 12%,#0e3437 24%,#0a2c37 38%,#092a37 47%,#103b4d 83%,#185667);
+ --grove-height:clamp(115px,12.5vw,198px);
 }
+html[data-winter] #allrecords#allrecords>.t-rec:has(footer.footer,footer.in-footer){
+ background:var(--snow-edge)!important
+}
+html[data-winter="night"] #allrecords#allrecords>.t-rec:has(#contacts.contacts-section),
+html[data-winter="night"] #allrecords#allrecords [data-spoki-part="13-contacts"]{
+ background:var(--pine)!important
+}
+html[data-winter="night"] #allrecords#allrecords>.t-rec:has([data-spoki-part="14-footer"]){
+ background:linear-gradient(var(--pine) 0 50%,var(--snow-edge) 50%)!important
+}
+html[data-winter="night"] #allrecords [data-spoki-part="14-footer"]{box-shadow:0 -2px var(--pine)}
 html[data-winter] #allrecords#allrecords .ny-bottom :is(.footer,.in-wrap){color:var(--sky-fg)!important}
 html[data-winter] #allrecords#allrecords .ny-bottom :is(.footer,.in-wrap) :is(p,nav,li,ul,span,a:not(.in-button):not(.alisa-phone),b,strong){
  color:var(--sky-fg)!important
@@ -332,7 +351,11 @@ html[data-winter] #allrecords#allrecords .ny-bottom :is(.in-wrap,.footer) :is(a:
 }
 html[data-winter] #allrecords#allrecords .ny-bottom :is(.in-wrap,.footer) a:focus-visible{outline-color:var(--sky-link)!important}
 html[data-winter] #allrecords#allrecords .ny-bottom .ny-backdrop canvas.ny-fall{opacity:.9}
-html[data-winter="night"] #allrecords#allrecords .ny-bottom .ny-backdrop canvas.ny-fall{opacity:.72}
+html[data-winter="night"] #allrecords#allrecords .ny-bottom .ny-backdrop canvas.ny-fall{opacity:.66}
+html[data-winter] #allrecords .ny-bottom .ny-land::after{
+ content:"";position:absolute;inset:auto 0 0;height:14px;
+ background:linear-gradient(to bottom,transparent,var(--snow-edge) 94%)
+}
 html[data-winter="light"] #allrecords#allrecords .ny-bottom ::selection{color:#a11f36!important;background:transparent!important;text-shadow:none!important}
 html[data-winter="night"] #allrecords#allrecords .ny-bottom ::selection{color:#ffac81!important;background:transparent!important;text-shadow:none!important}
 html[data-winter] #allrecords .ny-bottom .ny-land{
@@ -363,6 +386,7 @@ html[data-winter] #allrecords .ny-horizon{height:clamp(76px,8.2vw,126px);opacity
  html[data-winter] #allrecords :is(.in-hero,.ny-route) .ny-pine{width:110px;transform:translate(3%,-6%)}
  html[data-winter] #allrecords .in-section .ny-twig{width:80px}
  html[data-winter] #allrecords .ny-bottom{--grove-height:132px}
+ html[data-winter="night"] #allrecords#allrecords :is([data-spoki-part="14-footer"],footer.in-footer){--grove-height:104px}
  html[data-winter] #allrecords .ny-horizon{height:52px}
 }
 @media(max-width:368px){

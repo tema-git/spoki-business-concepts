@@ -82,8 +82,8 @@
         c.setTransform(d,0,0,d,0,0);
         const r=randomizer(1583+w+h);
         flakes.length=0;
-        const density=isFoot?(light?1870:1970):hero?(light?1850:1650):(light?2530:2220);
-        const count=Math.min(hero||isFoot?750:520,Math.max(64,Math.round(w*h/density)));
+        const density=hero?(light?1850:1650):light?(isFoot?1870:2530):2220;
+        const count=Math.min(hero||(isFoot&&light)?750:520,Math.max(64,Math.round(w*h/density)));
         for(let i=0;i<count;i++){
           const depth=r(),star=i%(hero?(light?21:29):25)===0;
           flakes.push({x:r()*(w+40),y:r()*(h+48),star,rad:star?6+r()*10:.57+2.64*depth**2,
@@ -133,7 +133,7 @@
       const W=Math.round(200*w/h),rand=randomizer(225);
       const cold=!mini&&festive;
       const fir=mini?['#b3cfc9','#8eb6af','#548e81']:cold?['#4b8191','#245568','#0d3942']:['#86afc0','#568b9a','#275e65'];
-      const lines=mini?[
+      const lines=mini||cold?[
         'M-5 121 Q'+W*.13+' 90 '+W*.35+' 131 T'+W*.77+' 114 T'+(W+5)+' 100',
         'M-5 130 C'+W*.15+' 135 '+W*.24+' 174 '+W*.43+' 140 S'+W*.71+' 114 '+(W+5)+' 148',
         'M-5 174 Q'+W*.2+' 128 '+W*.42+' 164 T'+W*.82+' 157 T'+(W+5)+' 146'
@@ -180,17 +180,17 @@
       }
       for(let i=-7;i<W+20;i+=9+rand()*18){
         const e=Math.abs(.5-i/W)*2;
-        tree(i|0,mini?138:117,.19+rand()*(cold?.46:.32)+e**4*.42,0,false);
+        tree(i|0,mini||cold?138:117,.19+rand()*.32+e**4*.42,0,false);
       }
       const bank=(k,paint)=>body+='<path d="'+lines[k]+'V204H-5Z" fill="'+paint+'" stroke="#fff" stroke-width="2.4"/>';
       bank(0,'url(#'+id+'h)');
-      for(let i=0;i<W;i+=20+rand()*(cold?34:48)){
+      for(let i=0;i<W;i+=(cold?22:20)+rand()*48){
         if(i>W*.22&&i<W*.74)continue;
-        tree(i|0,mini?151:134,.46+rand()*.68,1,false);
+        tree(i|0,mini||cold?151:134,.46+rand()*.68,1,false);
       }
       bank(1,'url(#'+id+'f)');
       const close=mini?[[16,180,1.23],[60,176,.84],[W-111,165,.83],[W-23,160,1.12],[W-68,163,1.4]]:
-        cold?[[8,163,.9],[90,158,.86],[48,162,1.36,1],[W-132,156,.78],[W-110,154,.94,1],[W-16,151,1.01],[W-61,153,1.31,1]]:
+        cold?[[13,180,1.03],[84,166,.75],[47,174,1.37,1],[W-108,165,.82],[W-18,160,1.12],[W-63,163,1.36,1]]:
              [[15,161,1.28],[59,164,.98],[92,162,.72],[W-85,149,.76],[W-26,156,1.12]];
       for(const [x,y,s,lit] of close)tree(x,y,s,2,lit);
       bank(2,mini?'#fffaf0':'url(#'+id+'f)');

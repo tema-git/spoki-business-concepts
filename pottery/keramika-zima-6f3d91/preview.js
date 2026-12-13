@@ -4,7 +4,7 @@
   const variant = new URL(location.href).searchParams.get('style')==='light' ? 'light' : 'night';
   document.documentElement.dataset.winter=variant;
   const base = new URL('./', script.src);
-  const revision = "3";
+  const revision = "4";
   const pages = new Set(script.dataset.routes.split(' '));
   const getLink = raw => {
     if (!raw || /^(?:#|tel:|mailto:)/i.test(raw)) return raw;
