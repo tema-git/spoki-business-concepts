@@ -42,6 +42,12 @@
   const ctx=canvas.getContext('2d');
   const front=element('ny-front',hero), stage=element('ny-stage',front);
   const wheel=hero.querySelector('.wheel-film');
+  const movement=wheel?.querySelector('.wheel-movement');
+  if(movement){
+    const show=()=>{if(movement.naturalWidth)movement.classList.add('ny-ready')};
+    movement.addEventListener('load',show,{once:true});
+    if(movement.complete)show();
+  }
   const frame=wheel && element('ny-frame',wheel);
   element('ny-pine',front);
   const toys=(home?(light?['star','bird']:['star','bird','bell']):['star']).map((shape,j)=>{

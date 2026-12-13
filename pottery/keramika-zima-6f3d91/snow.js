@@ -163,7 +163,8 @@
      if(records.some(record=>[...record.addedNodes].some(n=>n.nodeType===3)))requestAnimationFrame(layout);
    }).observe(el,{childList:true});
    document.addEventListener('visibilitychange',sync);reduced.addEventListener('change',sync);
-   layout();sync();
+   layout();sync();document.fonts.ready.then(layout);document.fonts.addEventListener('loadingdone',layout);
  }
- document.fonts.ready.then(()=>{if(wordmark)coat(wordmark,true);if(heading)coat(heading,false)});
+ if(wordmark)coat(wordmark,true);
+ if(heading)coat(heading,false);
 })();

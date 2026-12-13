@@ -332,6 +332,10 @@ html[data-winter="night"] #allrecords .ny-has-lights,html[data-winter] #allrecor
  .ny-corner:not(.is-visible) .ny-twig{opacity:.4;scale:.78}
 }
 @keyframes ny-twinkle{0%{opacity:.58}40%,100%{opacity:1}}
+
+html[data-winter] #allrecords #top .wheel-window .wheel-movement:not(.ny-ready){opacity:0!important}
+html[data-winter] #allrecords #top .wheel-movement{transition:opacity .24s ease}
+@media (prefers-reduced-motion:reduce){html[data-winter] #allrecords #top .wheel-window .wheel-movement{display:none!important}}
 </style>
 </head><body class="t-body" style="margin:0;"> <div id="allrecords" class="t-records" data-hook="blocks-collection-content-node" data-tilda-project-id="21684716" data-tilda-page-id="441742209" data-tilda-project-lang="RU"> <div id="rec6514862201" class="r t-rec" style=" " data-record-type="1370"> <!-- T1370 --> <div class="t1370"> <!-- nominify begin --> <style>@font-face{font-family:SpokiV1Onest;src:url("media/68e5e01d6265bd689677.woff2") format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0400-052F,U+2DE0-2DFF,U+A640-A69F}
 @font-face{font-family:SpokiV1Onest;src:url("media/052df74533250c2e0ca0.woff2") format('woff2');font-weight:100 900;font-display:swap}
@@ -2838,6 +2842,12 @@ html #allrecords .alisa-directions .alisa-card-photo > img[src$="/studio-dec-601
   const ctx=canvas.getContext('2d');
   const front=element('ny-front',hero), stage=element('ny-stage',front);
   const wheel=hero.querySelector('.wheel-film');
+  const movement=wheel?.querySelector('.wheel-movement');
+  if(movement){
+    const show=()=>{if(movement.naturalWidth)movement.classList.add('ny-ready')};
+    movement.addEventListener('load',show,{once:true});
+    if(movement.complete)show();
+  }
   const frame=wheel && element('ny-frame',wheel);
   element('ny-pine',front);
   const toys=(home?(light?['star','bird']:['star','bird','bell']):['star']).map((shape,j)=>{
@@ -3094,8 +3104,9 @@ html #allrecords .alisa-directions .alisa-card-photo > img[src$="/studio-dec-601
      if(records.some(record=>[...record.addedNodes].some(n=>n.nodeType===3)))requestAnimationFrame(layout);
    }).observe(el,{childList:true});
    document.addEventListener('visibilitychange',sync);reduced.addEventListener('change',sync);
-   layout();sync();
+   layout();sync();document.fonts.ready.then(layout);document.fonts.addEventListener('loadingdone',layout);
  }
- document.fonts.ready.then(()=>{if(wordmark)coat(wordmark,true);if(heading)coat(heading,false)});
+ if(wordmark)coat(wordmark,true);
+ if(heading)coat(heading,false);
 })();
 </script></body> </html>

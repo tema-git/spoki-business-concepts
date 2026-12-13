@@ -242,3 +242,7 @@ html[data-winter="night"] #allrecords .ny-has-lights,html[data-winter] #allrecor
  .ny-corner:not(.is-visible) .ny-twig{opacity:.4;scale:.78}
 }
 @keyframes ny-twinkle{0%{opacity:.58}40%,100%{opacity:1}}
+
+html[data-winter] #allrecords #top .wheel-window .wheel-movement:not(.ny-ready){opacity:0!important}
+html[data-winter] #allrecords #top .wheel-movement{transition:opacity .24s ease}
+@media (prefers-reduced-motion:reduce){html[data-winter] #allrecords #top .wheel-window .wheel-movement{display:none!important}}
