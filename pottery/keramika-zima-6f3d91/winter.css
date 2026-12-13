@@ -1,0 +1,244 @@
+/* Ceramic toys and fir. Styles scoped to the seasonal copy. */
+html[data-winter]{
+  --pine:#133e36;--juniper:#215546;--holly:#ac3438;--berry:#8c242d;
+  --porcelain:#fff8ea;--brass:#f3cf94;--ink:#3d3127;
+}
+html[data-winter] body{overflow-x:clip}
+html[data-winter="night"] #allrecords#allrecords ::selection{color:#af2639!important;background:transparent!important;text-shadow:none!important}
+html[data-winter="night"] #allrecords#allrecords :is(#top,.in-hero,.in-footer,.contacts-section) ::selection{
+  color:#ffac81!important;background:transparent!important
+}
+html[data-winter="night"] #allrecords #studio-header-bar .brand>span,
+html[data-winter="night"] #allrecords #studio-header-bar .in-brand>span{color:var(--pine)!important}
+html[data-winter="night"] #allrecords #studio-header-bar a[data-studio-magnet]>.studio-action-face{
+  background-color:var(--holly)!important;color:white!important
+}
+html[data-winter="night"] #allrecords #studio-header-bar a[data-studio-magnet].studio-phone>.studio-action-face{
+  background-color:var(--juniper)!important
+}
+html[data-winter="night"] #allrecords #studio-header-bar a[data-studio-magnet]:hover>.studio-action-face{filter:brightness(1.11)}
+html[data-winter] #allrecords#allrecords #top,
+html[data-winter] #allrecords#allrecords section.in-hero{
+  position:relative!important;isolation:isolate;overflow:visible!important;background:none!important
+}
+html[data-winter="night"] #allrecords #top::before,
+html[data-winter="night"] #allrecords#allrecords .in-hero::before{display:none!important}
+html[data-winter="night"] #allrecords #top .hero-copy,
+html[data-winter="night"] #allrecords#allrecords section.in-hero .in-hero-copy{position:relative;z-index:3}
+html[data-winter="night"] #allrecords#allrecords #top :is(h1,.underlink),
+html[data-winter="night"] #allrecords#allrecords .in-hero :is(h1,.in-intro){color:var(--porcelain)!important}
+html[data-winter="night"] #allrecords#allrecords #top h1 em,
+html[data-winter="night"] #allrecords#allrecords .in-hero :is(h1 em,.in-hero-tag){color:var(--brass)!important}
+html[data-winter="night"] #allrecords#allrecords #top :is(.hero-meta,.hero-meta p,.hero-description){color:#f5eede!important;opacity:1!important}
+html[data-winter="night"] #allrecords#allrecords #top .eyebrow,
+html[data-winter="night"] #allrecords#allrecords #top .eyebrow span{color:#f4d9aa!important}
+html[data-winter="night"] #allrecords#allrecords #top .eyebrow i{background:#f8cd7f!important;box-shadow:0 0 10px 1px #f8bf6c94}
+html[data-winter="night"] #allrecords#allrecords #top .underlink{border-color:#fff1c488!important}
+html[data-winter="night"] #allrecords#allrecords #top .button.olive,
+html[data-winter="night"] #allrecords#allrecords .in-hero .in-button:not(.in-plain){
+  background:var(--holly)!important;color:white!important;box-shadow:inset 0 0 0 1px #ffccab26,0 4px 14px #0c211a38!important
+}
+html[data-winter="night"] #allrecords#allrecords #top .button.olive:hover,
+html[data-winter="night"] #allrecords#allrecords .in-hero .in-button:not(.in-plain):hover{background:#bc3a40!important}
+html[data-winter="night"] #allrecords#allrecords .in-hero .in-button.in-plain{border-color:#f4d9aa99!important;color:var(--porcelain)!important;background-color:transparent!important}
+html[data-winter="night"] #allrecords#allrecords .in-hero .in-button.in-plain:hover{color:var(--brass)!important}
+html[data-winter="night"] #allrecords#allrecords #top .hero-actions .action-disc,
+html[data-winter="night"] #allrecords#allrecords #top .hero-actions a>span{background-color:#fae1ad!important;color:#253e32!important}
+html[data-winter="night"] #allrecords#allrecords #top a:focus-visible,
+html[data-winter="night"] #allrecords#allrecords .in-hero a:focus-visible{outline-color:var(--brass)!important;outline-offset:5px}
+html[data-winter] .ny-field,html[data-winter] .ny-front,html[data-winter] .ny-frame{
+  position:absolute!important;pointer-events:none!important;user-select:none;max-width:none!important;
+  top:0;bottom:0;left:calc(50% - 50vw);width:100vw;overflow:hidden
+}
+html[data-winter] .ny-field{z-index:-1;background:
+ radial-gradient(ellipse at 73% 52%,#29604b 0%,transparent 47%),
+ radial-gradient(ellipse at 10% 8%,#254f41 0%,transparent 53%),
+ linear-gradient(133deg,#113e34,#0e322c 65%,#102e27)}
+html[data-winter] .ny-field:before{position:absolute;inset:0;content:"";opacity:.075;
+ background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' width='160' height='160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E")}
+html[data-winter] .ny-field canvas{position:absolute!important;inset:0;display:block;width:100%!important;height:100%!important;pointer-events:none}
+html[data-winter] .ny-front{z-index:4}
+html[data-winter] .ny-stage{position:relative;height:100%;width:min(100%,1440px);margin:auto}
+html[data-winter] .ny-pine{
+  position:absolute;top:0;right:0;width:clamp(308px,26vw,450px);aspect-ratio:1.5;
+  background:url(spruce.webp) top right / 100% 100% no-repeat;
+  filter:drop-shadow(-3px 7px 8px #03160d47);transform:translate(6%,-10%) rotate(1deg);
+  transform-origin:100% 0
+}
+html[data-winter] .ny-toy{
+  position:absolute;top:-1px;left:var(--slot);width:var(--diam);padding-top:var(--drop);
+  transform-origin:50% 0;transform:translateX(-50%) rotate(var(--tilt,0deg));pointer-events:none;
+  z-index:1
+}
+html[data-winter] .ny-toy:before{
+  position:absolute;content:"";top:0;left:50%;width:1.5px;
+  height:calc(var(--drop) + var(--diam)*var(--eye));z-index:2;
+  background:linear-gradient(90deg,#96713f,#fff0b8 55%,#cb9654);
+  box-shadow:1px 2px 2px #15120950
+}
+html[data-winter] .ny-art{
+  display:block;position:relative;width:100%;background-image:url(toys.webp);background-repeat:no-repeat;
+  filter:drop-shadow(4px 9px 8px #001b174d)
+}
+html[data-winter] .ny-bird{--slot:89%;--diam:clamp(98px,8.7vw,136px);--drop:clamp(78px,7.25vw,118px);--eye:.1;--tilt:-3deg}
+html[data-winter] .ny-star{--slot:54%;--diam:clamp(78px,6.8vw,106px);--drop:clamp(44px,4.3vw,74px);--eye:.122;--tilt:4deg}
+html[data-winter] .ny-bell{--slot:96%;--diam:clamp(64px,5.25vw,80px);--drop:clamp(150px,13.5vw,224px);--eye:.135;--tilt:1deg}
+html[data-winter] .ny-bird>.ny-art{aspect-ratio:563/596;background-size:222.74% auto;background-position:4.05% 0}
+html[data-winter] .ny-star>.ny-art{aspect-ratio:615/592;background-size:203.9% auto;background-position:97.03% 0}
+html[data-winter] .ny-bell>.ny-art{aspect-ratio:540/657;background-size:232.22% auto;background-position:4.06% 100%}
+html[data-winter] .ny-house{
+  position:absolute;width:clamp(122px,12.25vw,180px);aspect-ratio:680/637;
+  background-size:184.412% auto;background-position:98.606% 100%;bottom:6%;left:49.5%;
+  filter:drop-shadow(4px 10px 8px #041c17a8)
+}
+html[data-winter] .ny-house:before{position:absolute;content:"";inset:-20%;
+ background:radial-gradient(ellipse 46% 50% at 45% 51%,#ffc25948,transparent 89%);mix-blend-mode:screen}
+html[data-winter] .ny-spark{
+  position:absolute;display:block;left:var(--x);top:var(--y);width:var(--size);height:var(--size);
+  filter:drop-shadow(0 0 7px #ffd88885)
+}
+html[data-winter] .ny-spark:before{content:"";display:block;width:100%;height:100%;background:#ffdea0;
+ clip-path:polygon(50% 0,56% 35%,64% 44%,95% 50%,64% 56%,56% 65%,50% 100%,44% 65%,36% 56%,5% 50%,36% 44%,44% 35%)}
+html[data-winter] .ny-frame{inset:-3.5% -3.5% -4.5% -2%;width:auto;z-index:-1;overflow:visible;transform:rotate(-8deg)}
+html[data-winter] .ny-frame:before,html[data-winter] .ny-frame:after{
+  content:"";position:absolute;inset:0;border:1px solid #f6d398ae;
+  border-radius:51% 49% 44% 56% / 58% 47% 53% 42%;transform:rotate(7deg)
+}
+html[data-winter] .ny-frame:after{border-radius:53% 47% 56% 44% / 43% 53% 47% 57%;border-color:#f8ddad73;transform:rotate(10deg)}
+html[data-winter] #allrecords #top .wheel-film{overflow:visible!important;isolation:isolate;z-index:1}
+html[data-winter="night"] #allrecords#allrecords .in-footer,html[data-winter="night"] #allrecords#allrecords .contacts-section{background-color:var(--pine)!important}
+html[data-winter="night"] #allrecords#allrecords :is(#classes,#gifts,#studio,#spoki-process,#spoki-faq-section,.in-section,#occasions) h2 em{color:#992e36!important}
+html[data-winter="night"] #allrecords#allrecords :is(#classes,#gifts,#studio,#spoki-process,#spoki-faq-section,.in-section,#occasions) h2{color:var(--pine)!important}
+html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:clamp(190px,17vw,325px)}
+html[data-winter] #allrecords#allrecords .in-hero .ny-star{--diam:clamp(50px,5vw,82px);--slot:93%;--drop:clamp(35px,4.5vw,80px)}
+html[data-winter] #allrecords#allrecords .winter-demo-note{font:500 15px/1.4 Onest,Arial,sans-serif;color:inherit;grid-column:1/-1;margin:10px 0 0}
+html[data-winter] #allrecords#allrecords .winter-demo-note button{padding:0;background:none;color:inherit;border:0;text-decoration:underline;font:inherit}
+html[data-winter] .winter-blog{font:500 18px/1.4 Onest,Arial,sans-serif;padding:56px 18px;text-align:center;background:#eae9dc}
+html[data-winter] #allrecords .winter-blog h2{font:italic 400 clamp(36px,4vw,65px)/1.15 Georgia,serif!important;color:var(--pine)!important;margin-bottom:22px}
+html[data-winter] #allrecords .winter-blog a,html[data-winter] #allrecords .winter-map{
+  font:500 18px/1.3 Onest,Arial,sans-serif!important;display:inline-flex;align-items:center;justify-content:center;
+  color:white!important;padding:16px 24px;border-radius:46px;background:var(--holly);text-decoration:none!important
+}
+html[data-winter] #allrecords [data-record-type="125"]{display:grid;place-items:center;padding:48px 16px;text-align:center}
+html[data-winter] #allrecords#allrecords .alisa-native-map{display:grid!important;place-items:center;min-height:185px!important;height:auto!important;background:#f8efdb!important}
+html[data-winter] #allrecords#allrecords .alisa-live-map{min-height:0!important;height:auto!important;align-self:start!important}
+@media (min-width:1800px){
+  html[data-winter] .ny-bell{--slot:94%}
+  html[data-winter] .ny-pine{right:calc(50% - 810px);transform:translate(5%,-7%)}
+}
+@media (max-width:1080px){
+  html[data-winter] .ny-pine{width:27vw}
+  html[data-winter] .ny-bird{--slot:90%;--diam:9.3vw;--drop:7vw}
+  html[data-winter] .ny-star{--diam:7.3vw}
+  html[data-winter] .ny-bell{display:none}
+  html[data-winter] .ny-house{width:12vw;left:55%}
+}
+@media (max-width:900px){
+  html[data-winter] #allrecords #top{padding-bottom:42px!important}
+  html[data-winter] .ny-star{display:none}
+  html[data-winter] .ny-bird{--slot:89%;--diam:clamp(65px,12vw,93px);--drop:48px}
+  html[data-winter] .ny-house{width:15vw;bottom:2%;left:auto;right:4%}
+  html[data-winter] .ny-stage .ny-spark:nth-last-of-type(n+4){display:none}
+  html[data-winter] .ny-frame{inset:-3% -2% -3% -2%;transform:rotate(-6deg)}
+  html[data-winter] .ny-frame:before{border-radius:30px;transform:none;inset:0;rotate:4deg}
+  html[data-winter] .ny-frame:after{border-radius:30px;transform:none;inset:2%;rotate:8deg}
+  html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:145px;transform:translate(35%,-24%)}
+  html[data-winter] #allrecords#allrecords .in-hero .ny-star{display:none}
+}
+@media (max-width:600px){
+  html[data-winter] .ny-pine{width:clamp(136px,41vw,210px);transform:translate(15%,-16%)}
+  html[data-winter] .ny-bird{--slot:89%;--drop:34px;--diam:clamp(58px,16.5vw,84px)}
+  html[data-winter] .ny-house{width:clamp(92px,26vw,120px);bottom:1.6%;right:1%}
+  html[data-winter] #allrecords #top .hero-story{margin-top:9px!important}
+  html[data-winter] .ny-frame{inset:-3% -1% -3% -1%;transform:rotate(-5deg)}
+  html[data-winter] .ny-frame:after{rotate:7deg}
+  html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:112px;transform:translate(42%,-34%)}
+}
+@media (max-width:368px){
+  html[data-winter] .ny-pine{width:122px;transform:translate(16%,-16%)}
+  html[data-winter] .ny-bird{--slot:90%;--drop:26px;--diam:52px}
+}
+@media (prefers-reduced-motion:no-preference){
+  html[data-winter] .ny-spark{animation:ceramic-glint 4.1s ease-in-out var(--wait) infinite alternate}
+  html[data-winter] .ny-house:before{animation:ceramic-flame 3s ease-in-out infinite alternate}
+  html[data-winter] .ny-field.is-paused *,html[data-winter] .ny-field.is-paused ~ .ny-front *{animation-play-state:paused}
+}
+@keyframes ceramic-glint{from{opacity:.42;transform:scale(.73) rotate(-10deg)}to{opacity:1;transform:scale(1.06) rotate(13deg)}}
+@keyframes ceramic-flame{from{opacity:.3}to{opacity:.95}}
+
+
+html[data-winter] #allrecords #studio-header-bar canvas.ny-caps,
+html[data-winter] #allrecords #top .hero-copy canvas.ny-caps{display:block!important;position:absolute!important;z-index:5!important;pointer-events:none!important;user-select:none!important;max-width:none!important;max-height:none!important;margin:0!important;opacity:1!important}
+html[data-winter] #allrecords [data-spoki-part="02-top"]{overflow-x:clip!important;overflow-y:visible!important}
+html[data-winter="night"] #allrecords#allrecords #top .hero-actions a>span{border-radius:50%!important}
+html[data-winter="light"] .ny-field{background:transparent}
+html[data-winter="light"] .ny-field:before{display:none}
+html[data-winter="light"] .ny-pine{width:clamp(210px,18.5vw,325px);transform:translate(8%,-16%)}
+html[data-winter="light"] .ny-bird{--diam:clamp(76px,7.5vw,110px);--slot:92%;--drop:clamp(57px,5.9vw,94px)}
+html[data-winter="light"] .ny-star{--diam:clamp(58px,5.1vw,82px);--slot:54%}
+html[data-winter="light"] .ny-frame:after{display:none}
+html[data-winter="light"] .ny-frame:before{border-color:#ba904f9c}
+html[data-winter] #allrecords #studio-header-bar a.studio-phone .studio-action-face{border-radius:999px}
+html[data-winter] #allrecords#allrecords .in-hero .ny-pine{z-index:0}
+html[data-winter] #allrecords#allrecords .in-hero .ny-stage{z-index:1}
+@media (min-width:641px) and (max-width:900px){
+  html[data-winter] .ny-frame:before, html[data-winter] .ny-frame:after{border-radius:51% 49% 44% 56% / 58% 47% 53% 42%}
+  html[data-winter] .ny-house{bottom:20%;right:32%;width:13vw}
+  html[data-winter] .ny-bird{--diam:9vw;--drop:6vw;--slot:91%}
+}
+@media(max-width:900px){
+  html[data-winter="light"] .ny-pine{width:clamp(120px,30vw,180px);transform:translate(12%,-13%)}
+  html[data-winter="light"] .ny-bird{--diam:clamp(48px,14vw,76px);--drop:clamp(26px,8vw,48px);--slot:89.5%}
+  html[data-winter] .ny-stage .ny-spark:nth-last-of-type(3){display:none}
+  html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:135px;transform:translate(26%,-17%)}
+}
+@media(max-width:600px){
+  html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:120px;transform:translate(18%,-12%)}
+  html[data-winter] #allrecords#allrecords .in-hero .in-hero-grid{padding-top:max(60px, 12vw)!important}
+  html[data-winter] #allrecords#allrecords .in-hero .ny-star{display:block;--diam:41px;--drop:16px;--slot:91%}
+}
+@media(min-width:1800px){
+  html[data-winter] .ny-pine{right:0}
+  html[data-winter] .ny-stage{max-width:none}
+  html[data-winter] .ny-star{--slot:calc(50% + 55px)}
+  html[data-winter] .ny-bird{--slot:calc(100% - 175px)}
+  html[data-winter] .ny-bell{--slot:calc(100% - 61px)}
+}
+
+html[data-winter="night"] #allrecords #dates{background-color:#862c36!important}
+html[data-winter="night"] #allrecords #dates h2 em,html[data-winter="night"] #allrecords #contacts h2 em{color:var(--brass)!important}
+html[data-winter="night"] #allrecords #dates .button{background:#174539!important;color:#fff7ed!important}
+html[data-winter="night"] #allrecords#allrecords #dates .button:hover{background:#205546!important}
+html[data-winter="night"] #allrecords #contacts .button,html[data-winter="night"] #allrecords #try-clay .button,html[data-winter="night"] #allrecords #contacts .alisa-social--primary{background:var(--holly)!important;color:white!important}
+html[data-winter="night"] #allrecords :is(.in-section,.in-promo,.spoki-inner) :is(.spoki-test-action,.in-button:not(.in-plain):not(.in-footer *),.in-submit),
+html[data-winter="night"] #allrecords #classes .choice-tabs [aria-selected="true"]{background:var(--juniper)!important;color:white!important}
+html[data-winter="night"] #allrecords#allrecords .in-hero .in-button:not(.in-plain){background:var(--holly)!important}
+html[data-winter="night"] #allrecords #gifts .button{background-color:var(--berry)!important}
+html[data-winter="night"] #allrecords :is(.studio-section,.clay-playground){background-color:#e4e9dd!important}
+html[data-winter="night"] #allrecords section.alisa-seasonal{background-color:#eae1ce!important}
+html[data-winter="night"] #allrecords .ny-has-lights,html[data-winter] #allrecords .ny-corner{position:relative}
+.ny-lights{position:absolute;inset:0 0 auto;height:clamp(25px,3.4vw,53px);width:100%;overflow:hidden;pointer-events:none;display:flex;z-index:2}
+.ny-lights>svg{display:block;min-width:0;flex:1;height:100%;color:#806130;overflow:visible}
+.ny-lights .ny-lamp{position:absolute;transform:translateX(-50%) rotate(var(--rot));transform-origin:top;width:clamp(5px,.47vw,7px);height:clamp(7px,.74vw,12px);border-radius:42% 42% 55% 55%;background:#fff3c5;box-shadow:0 0 3px #ffc047,0 0 8px 2px #ffbd5599,0 0 18px 5px #f7a83e55}
+.ny-lamp:before{content:"";position:absolute;top:-2px;left:9%;width:82%;height:3px;border-radius:1px;background:#745629}
+.ny-corner .ny-twig{position:absolute;z-index:1;right:0;top:0;pointer-events:none;width:clamp(130px,19vw,320px);aspect-ratio:1.5;background:url(spruce.webp) top right/100% auto no-repeat;transform-origin:top right}
+#studio.ny-corner .ny-twig{width:clamp(100px,12vw,230px)}
+#try-clay.ny-corner .ny-twig{left:0;right:auto;transform:scaleX(-1);transform-origin:50% 50%;width:clamp(125px,16vw,270px)}
+#allrecords #gifts.ny-corner .ny-twig{width:clamp(126px,14vw,225px)}
+#allrecords .ny-corner .ny-twig:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 77% 13%,#ffd68936,transparent 16%),radial-gradient(ellipse at 92% 45%,#ffdd7b20,transparent 20%)}
+@media(max-width:1040px){
+ #allrecords #gifts.ny-corner .ny-twig{width:115px}
+ #allrecords #studio.ny-corner .ny-twig{width:105px}
+ #allrecords #try-clay.ny-corner .ny-twig{width:100px}
+}
+@media(max-width:720px){
+ #allrecords #gifts.ny-corner .ny-twig{width:86px}
+ #allrecords #studio.ny-corner .ny-twig{width:84px}
+ #allrecords #try-clay.ny-corner .ny-twig{left:auto;right:0;transform:none;width:102px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .ny-lights.is-visible .ny-lamp{animation:ny-twinkle 3s var(--lag) ease-in-out infinite alternate}
+ .ny-corner .ny-twig{transition:opacity .5s ease,scale .75s cubic-bezier(.16,.75,.25,1)}
+ .ny-corner:not(.is-visible) .ny-twig{opacity:.4;scale:.78}
+}
+@keyframes ny-twinkle{0%{opacity:.58}40%,100%{opacity:1}}
