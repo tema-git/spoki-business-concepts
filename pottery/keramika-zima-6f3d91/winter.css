@@ -181,7 +181,7 @@ html[data-winter] #allrecords#allrecords .in-hero .ny-stage{z-index:1}
   html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:135px;transform:translate(26%,-17%)}
 }
 @media(max-width:600px){
-  html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:120px;transform:translate(18%,-12%)}
+  html[data-winter] #allrecords#allrecords .in-hero .ny-pine{width:120px;transform:translate(3%,-6%)}
   html[data-winter] #allrecords#allrecords .in-hero .in-hero-grid{padding-top:max(60px, 12vw)!important}
   html[data-winter] #allrecords#allrecords .in-hero .ny-star{display:block;--diam:41px;--drop:16px;--slot:91%}
 }
@@ -288,24 +288,64 @@ html[data-winter] #allrecords .ny-backdrop canvas.ny-fall{
 html[data-winter] #allrecords .ny-edge{
  z-index:1;left:calc(50% - 50vw);width:100vw;max-width:none;right:auto
 }
-html[data-winter] #allrecords .ny-edge .ny-twig{transform:translate(12%,-8%);transform-origin:50% 50%}
-html[data-winter] #allrecords #try-clay .ny-edge .ny-twig{transform:translate(-12%,-8%) scaleX(-1)}
-html[data-winter] #allrecords :is(#top,.in-hero,.ny-route) .ny-pine{right:0;transform:translate(11%,-11%)}
+html[data-winter] #allrecords .ny-edge .ny-twig{transform:translate(3%,-3%);transform-origin:50% 50%}
+html[data-winter] #allrecords #try-clay .ny-edge .ny-twig{transform:translate(-3%,-3%) scaleX(-1)}
+html[data-winter] #allrecords :is(#top,.in-hero,.ny-route) .ny-pine{right:0;transform:translate(3%,-6%)}
 html[data-winter] #allrecords .in-section .ny-twig{width:clamp(112px,12.8vw,224px)}
 html[data-winter] #allrecords #form.in-section{background:linear-gradient(140deg,#e0ebe4,#f3efe3 68%,#d6e6e4)!important}
 html[data-winter="night"] #allrecords #form.in-section{background:linear-gradient(138deg,#d1e0d7,#f4ecdb 68%,#dce9de)!important}
 html[data-winter] #allrecords :is(#dates,#contacts,.in-footer) .ny-fall{opacity:.66}
 html[data-winter] #allrecords #studio .ny-fall{opacity:.75}
 html[data-winter] #allrecords .ny-bottom{
- --grove-height:clamp(115px,12.5vw,198px);
+ --grove-height:clamp(154px,15vw,230px);
  padding-bottom:var(--grove-height)!important
 }
-html[data-winter] #allrecords [data-spoki-part="14-footer"]{
- background:linear-gradient(155deg,#fdf9eb,#e3eeea 54%,#afcece)!important
+/* Full-bleed sky on the home and inner footers, including the space under the links. */
+html[data-winter] #allrecords#allrecords :is([data-spoki-part="14-footer"],footer.in-footer){
+ --sky-fg:#173d46;--sky-head:#104f50;--sky-link:#972b39;--sky-line:#40758a61;
+ --sky:linear-gradient(175deg,#e3f4fa 0%,#c9e4f0 42%,#add4e6 86%,#deeff6);
+ background:var(--sky)!important;color:var(--sky-fg)!important;
+ isolation:isolate;position:relative;overflow:clip
 }
-html[data-winter="night"] #allrecords [data-spoki-part="14-footer"]{
- background:linear-gradient(152deg,#f7f4e8 10%,#d7e7e4 67%,#91b5bb)!important
+html[data-winter="night"] #allrecords#allrecords :is([data-spoki-part="14-footer"],footer.in-footer){
+ --sky-fg:#f4fbff;--sky-head:#ffdda3;--sky-link:#ffe09e;--sky-line:#bcdfe959;
+ --sky:radial-gradient(ellipse 75% 50% at 92% 104%,#348e98a8,transparent),
+       linear-gradient(170deg,#0c3234 0%,#092a37 48%,#103b4d 83%,#185667);
 }
+html[data-winter] #allrecords#allrecords .ny-bottom :is(.footer,.in-wrap){color:var(--sky-fg)!important}
+html[data-winter] #allrecords#allrecords .ny-bottom :is(.footer,.in-wrap) :is(p,nav,li,ul,span,a:not(.in-button):not(.alisa-phone),b,strong){
+ color:var(--sky-fg)!important
+}
+html[data-winter] #allrecords#allrecords .ny-bottom :is(.footer,.in-wrap) :is(.footer-brand,h2,h3){color:var(--sky-head)!important}
+html[data-winter] #allrecords#allrecords .ny-bottom .studio-footer-row{border-color:var(--sky-line)!important}
+html[data-winter] #allrecords#allrecords .ny-bottom .footer .alisa-phone,
+html[data-winter] #allrecords#allrecords .ny-bottom .in-wrap .in-button{
+ color:white!important;background:#164b47!important
+}
+html[data-winter="night"] #allrecords#allrecords .ny-bottom .footer .alisa-phone,
+html[data-winter="night"] #allrecords#allrecords .ny-bottom .in-wrap .in-button{
+ color:#1b383a!important;background:#ffdfa6!important
+}
+html[data-winter] #allrecords#allrecords .ny-bottom :is(.in-wrap,.footer) :is(a:not(.in-button):not(.alisa-phone):hover,a:not(.in-button):not(.alisa-phone):focus-visible),
+html[data-winter] #allrecords#allrecords .ny-bottom :is(.in-wrap,.footer) :is(a:hover,a:focus-visible):not(.in-button):not(.alisa-phone) span{
+ color:var(--sky-link)!important
+}
+html[data-winter] #allrecords#allrecords .ny-bottom :is(.in-wrap,.footer) a:focus-visible{outline-color:var(--sky-link)!important}
+html[data-winter] #allrecords#allrecords .ny-bottom .ny-backdrop canvas.ny-fall{opacity:.9}
+html[data-winter="night"] #allrecords#allrecords .ny-bottom .ny-backdrop canvas.ny-fall{opacity:.72}
+html[data-winter="light"] #allrecords#allrecords .ny-bottom ::selection{color:#a11f36!important;background:transparent!important;text-shadow:none!important}
+html[data-winter="night"] #allrecords#allrecords .ny-bottom ::selection{color:#ffac81!important;background:transparent!important;text-shadow:none!important}
+html[data-winter] #allrecords .ny-bottom .ny-land{
+ background:radial-gradient(ellipse 98% 53% at 86% 118%,#f8fdff 99%,transparent 100%),
+            radial-gradient(ellipse 90% 48% at 0% 115%,#d4e8f4 99%,transparent 100%)
+}
+html[data-winter] #allrecords .ny-bottom .ny-land:not(:empty){background:none}
+html[data-winter] #allrecords .ny-bottom .ny-land>svg{overflow:hidden}
+html[data-winter] #allrecords .ny-bottom .ny-backdrop{background:var(--sky)}
+html[data-winter="light"] #allrecords .ny-bottom .ny-lamp{box-shadow:0 0 3px #ff9c26,0 0 9px 4px #f6b03e7a}
+html[data-winter="light"] #allrecords .ny-bottom .ny-lights path{stroke:#77959c}
+html[data-winter="night"] #allrecords .ny-bottom .ny-lights path{stroke:#bcb38f}
+
 html[data-winter] #allrecords [data-spoki-part="14-footer"] footer.footer{
  background:transparent!important;padding-bottom:0!important;margin-bottom:0!important
 }
@@ -319,10 +359,10 @@ html[data-winter] #allrecords .ny-horizon{height:clamp(76px,8.2vw,126px);opacity
  html[data-winter] #allrecords .ny-horizon{height:74px}
 }
 @media(max-width:720px){
- html[data-winter] #allrecords #try-clay .ny-edge .ny-twig{transform:translate(13%,-10%);width:90px}
- html[data-winter] #allrecords :is(.in-hero,.ny-route) .ny-pine{width:110px;transform:translate(18%,-12%)}
+ html[data-winter] #allrecords #try-clay .ny-edge .ny-twig{transform:translate(3%,-4%);width:90px}
+ html[data-winter] #allrecords :is(.in-hero,.ny-route) .ny-pine{width:110px;transform:translate(3%,-6%)}
  html[data-winter] #allrecords .in-section .ny-twig{width:80px}
- html[data-winter] #allrecords .ny-bottom{--grove-height:104px}
+ html[data-winter] #allrecords .ny-bottom{--grove-height:132px}
  html[data-winter] #allrecords .ny-horizon{height:52px}
 }
 @media(max-width:368px){
@@ -355,11 +395,11 @@ html[data-winter] #allrecords .ny-route .ny-pine{width:clamp(160px,18vw,310px)}
 
 @media(max-width:720px){
  html[data-winter] #allrecords#allrecords .in-hero .ny-pine,
- html[data-winter] #allrecords#allrecords .ny-route .ny-pine{width:108px;transform:translate(14%,-15%)}
+ html[data-winter] #allrecords#allrecords .ny-route .ny-pine{width:99px;transform:translate(3%,-6%)}
  html[data-winter] #allrecords#allrecords .in-hero .in-hero-grid,
  html[data-winter] #allrecords#allrecords .ny-route{padding-top:max(72px,12vw)!important}
  html[data-winter] #allrecords #try-clay .eyebrow{margin-top:17px!important}
 }
 @media(max-width:600px){
- html[data-winter] #allrecords #top .ny-pine{transform:translate(14%,-15%);max-width:min(clamp(118px,38vw,171px),calc((100vw - 242px) * 1.14))}
+ html[data-winter] #allrecords #top .ny-pine{transform:translate(3%,-7%);max-width:min(clamp(110px,32vw,142px),calc(100vw - 242px))}
 }

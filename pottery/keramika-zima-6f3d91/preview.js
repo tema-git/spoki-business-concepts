@@ -4,6 +4,7 @@
   const variant = new URL(location.href).searchParams.get('style')==='light' ? 'light' : 'night';
   document.documentElement.dataset.winter=variant;
   const base = new URL('./', script.src);
+  const revision = "3";
   const pages = new Set(script.dataset.routes.split(' '));
   const getLink = raw => {
     if (!raw || /^(?:#|tel:|mailto:)/i.test(raw)) return raw;
@@ -13,13 +14,15 @@
     if (url.href.startsWith(base.href)) {
       const leaf=url.pathname.slice(base.pathname.length).replace(/\.html$/,'');
       if (leaf && leaf!=='index' && !pages.has(leaf)) return raw;
-      if (url.searchParams.get('style') === variant) return raw;
+      if (url.searchParams.get('style') === variant && url.searchParams.get('v')===revision) return raw;
       url.searchParams.set('style',variant);
+      url.searchParams.set('v',revision);
       return url.href;
     }
     const name = url.pathname.replace(/^\/|\/$/g,'');
     if (name && !pages.has(name)) return raw;
     url.searchParams.set('style',variant);
+    url.searchParams.set('v',revision);
     return new URL((name ? name + '.html' : './') + url.search + url.hash,base).href;
   };
   window.previewLink=getLink;
