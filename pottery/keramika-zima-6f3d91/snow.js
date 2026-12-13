@@ -3,7 +3,7 @@
  const night=document.documentElement.dataset.winter==='night';
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const wordmark=document.querySelector('#studio-header-bar :is(.brand,.in-brand)>span');
- const heading=night&&document.querySelector('#top.hero h1');
+ const heading=document.querySelector('#top.hero h1');
  const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
  function coat(el,logo){
    let node=Array.from(el.childNodes).find(n=>n.nodeType===3&&n.nodeValue.trim());
